@@ -54,61 +54,61 @@
             </h3>
             <article class="blog-post">
                 <div class="row">
+                    <div class="col-auto d-none d-lg-block">
+                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="200" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#777"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+                    </div>
                     <div class="col">
                         <h2 class="display-5 link-body-emphasis mb-1">Sample blog post</h2>
                         <p class="blog-post-meta">January 1, 2021 by <a href="#">Mark</a></p>
                         <p>This is some additional paragraph placeholder content. It has been written to fill the available space and show how a longer snippet of text affects the surrounding content. We'll repeat it often to keep the demonstration flowing, so be on the lookout for this exact same string of text.</p>
-                    </div>
-                    <div class="col-auto d-none d-lg-block">
-                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="250" preserveAspectRatio="xMidYMid slice" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
                     </div>
                 </div>
             </article>
             <article class="blog-post">
                 <div class="row">
+                    <div class="col-auto d-none d-lg-block">
+                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="200" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#777"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+                    </div>
                     <div class="col">
                         <h2 class="display-5 link-body-emphasis mb-1">Sample blog post</h2>
                         <p class="blog-post-meta">January 1, 2021 by <a href="#">Mark</a></p>
                         <p>This is some additional paragraph placeholder content. It has been written to fill the available space and show how a longer snippet of text affects the surrounding content. We'll repeat it often to keep the demonstration flowing, so be on the lookout for this exact same string of text.</p>
-                    </div>
-                    <div class="col-auto d-none d-lg-block">
-                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="250" preserveAspectRatio="xMidYMid slice" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
                     </div>
                 </div>
             </article>
             <article class="blog-post">
                 <div class="row">
+                    <div class="col-auto d-none d-lg-block">
+                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="200" preserveAspectRatio="xMidYMid slice" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+                    </div>
                     <div class="col">
                         <h2 class="display-5 link-body-emphasis mb-1">Sample blog post</h2>
                         <p class="blog-post-meta">January 1, 2021 by <a href="#">Mark</a></p>
                         <p>This is some additional paragraph placeholder content. It has been written to fill the available space and show how a longer snippet of text affects the surrounding content. We'll repeat it often to keep the demonstration flowing, so be on the lookout for this exact same string of text.</p>
-                    </div>
-                    <div class="col-auto d-none d-lg-block">
-                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="250" preserveAspectRatio="xMidYMid slice" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
                     </div>
                 </div>
             </article>
             <article class="blog-post">
                 <div class="row">
+                    <div class="col-auto d-none d-lg-block">
+                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="200" preserveAspectRatio="xMidYMid slice" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+                    </div>
                     <div class="col">
                         <h2 class="display-5 link-body-emphasis mb-1">Sample blog post</h2>
                         <p class="blog-post-meta">January 1, 2021 by <a href="#">Mark</a></p>
                         <p>This is some additional paragraph placeholder content. It has been written to fill the available space and show how a longer snippet of text affects the surrounding content. We'll repeat it often to keep the demonstration flowing, so be on the lookout for this exact same string of text.</p>
-                    </div>
-                    <div class="col-auto d-none d-lg-block">
-                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="250" preserveAspectRatio="xMidYMid slice" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
                     </div>
                 </div>
             </article>
             <article class="blog-post">
                 <div class="row">
+                    <div class="col-auto d-none d-lg-block">
+                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="200" preserveAspectRatio="xMidYMid slice" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
+                    </div>
                     <div class="col">
                         <h2 class="display-5 link-body-emphasis mb-1">Sample blog post</h2>
                         <p class="blog-post-meta">January 1, 2021 by <a href="#">Mark</a></p>
                         <p>This is some additional paragraph placeholder content. It has been written to fill the available space and show how a longer snippet of text affects the surrounding content. We'll repeat it often to keep the demonstration flowing, so be on the lookout for this exact same string of text.</p>
-                    </div>
-                    <div class="col-auto d-none d-lg-block">
-                        <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img " height="250" preserveAspectRatio="xMidYMid slice" role="img" width="200" xmlns="http://www.w3.org/2000/svg"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
                     </div>
                 </div>
             </article>
