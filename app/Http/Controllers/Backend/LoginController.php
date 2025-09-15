@@ -31,12 +31,12 @@ class LoginController extends Controller
         if (Auth::attempt($credentials)) {
             $request->session()->regenerate();
 
-            return redirect()->intended('backend');
+            return redirect()->intended('backend')->with('success', 'Login successfully!');
         }
 
         return back()->withErrors([
             'email' => 'The provided credentials do not match our records.',
-        ])->onlyInput('email');
+        ]);
     }
 
     public function logout(Request $request): RedirectResponse
