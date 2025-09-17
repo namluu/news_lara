@@ -3,7 +3,7 @@
 @section('title', 'Article Edit' . $article->name)
 
 @section('content')
-<p><a href="{{ route('backend.article.index') }}" class="btn btn-primary">Back to articles</a></p>
+<p><a href="{{ route('backend.article.index') }}" class="btn btn-primary">Back to list</a></p>
 
 <form method="POST" action="{{ route('backend.article.update', $article->id) }}">
     @csrf
@@ -25,11 +25,14 @@
         </select>
     </div>
     <div class="mb-3">
-        <span>Enable: </span>
-        <label for="yes">Yes</label>
-        <input type="radio" name="enabled" id="yes" value="1" {{ $article->enabled ? 'checked' : '' }}>
-        <label for="no">No</label>
-        <input type="radio" name="enabled" id="no" value="0" {{ !$article->enabled ? 'checked' : '' }}>
+        <div class="form-check">
+            <input type="radio" name="enabled" id="yes" value="1" {{ $article->enabled ? 'checked' : '' }} class="form-check-input">
+            <label class="form-check-label" for="yes">Enable</label>
+        </div>
+        <div class="form-check">
+            <input type="radio" name="enabled" id="no" value="0" {{ !$article->enabled ? 'checked' : '' }} class="form-check-input">
+            <label class="form-check-label" for="no">Disable</label>
+        </div>
     </div>
     <div class="mb-3">
         <textarea name="content" cols="100" rows="10" class="form-control"></textarea>

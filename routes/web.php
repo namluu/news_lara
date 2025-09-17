@@ -5,6 +5,7 @@ use App\Http\Controllers\Backend\BackendController;
 use App\Http\Controllers\Backend\LoginController;
 use App\Http\Controllers\Backend\CategoryController;
 use App\Http\Controllers\Backend\ArticleController;
+use App\Http\Controllers\Backend\AdminController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -37,6 +38,14 @@ Route::prefix('/backend')->group(function() {
         Route::get('/cms/articles/edit/{id}', [ArticleController::class, 'edit'])->name('backend.article.edit');
         Route::put('/cms/articles/{id}', [ArticleController::class, 'update'])->name('backend.article.update');
         Route::delete('/cms/articles/{id}', [ArticleController::class, 'destroy'])->name('backend.article.destroy');
+
+        // Admin
+        Route::get('/admins', [AdminController::class, 'index'])->name('backend.admin.index');
+        Route::get('/admins/create', [AdminController::class, 'create'])->name('backend.admin.create');
+        Route::post('/admins', [AdminController::class, 'store'])->name('backend.admin.store');
+        Route::get('/admins/edit/{id}', [AdminController::class, 'edit'])->name('backend.admin.edit');
+        Route::put('/admins/{id}', [AdminController::class, 'update'])->name('backend.admin.update');
+        Route::delete('/admins/{id}', [AdminController::class, 'destroy'])->name('backend.admin.destroy');
     });
 
     // Login Routes

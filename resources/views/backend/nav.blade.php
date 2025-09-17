@@ -20,4 +20,11 @@
             Article
         </a>
     </li>
+    <li class="nav-item">
+        <a class="nav-link {{ request()->routeIs('backend.admin.*') ? 'active' : ''}}"
+           href="{{ route('backend.admin.index') }}">
+            <i class="bi bi-person"></i>
+            Admin
+        </a>
+    </li>
 </ul>

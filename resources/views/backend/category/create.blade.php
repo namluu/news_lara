@@ -3,7 +3,7 @@
 @section('title', 'Category Create')
 
 @section('content')
-<p><a href="{{ route('backend.category.index') }}" class="btn btn-primary">Back to categories</a></p>
+<p><a href="{{ route('backend.category.index') }}" class="btn btn-primary">Back to list</a></p>
 
 <form method="POST" action="{{ route('backend.category.store') }}">
     @csrf
