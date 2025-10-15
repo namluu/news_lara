@@ -11,6 +11,7 @@
     <tr>
         <th>#</th>
         <th>Name</th>
+        <th>Category</th>
         <th>Active</th>
         <th>Action</th>
     </tr>
@@ -18,6 +19,7 @@
     <tr>
         <td><?= $article->id ?></td>
         <td><a href="{{ route('backend.article.edit', $article->id) }}"><?= $article->name ?></a></td>
+        <td>{{ $article->category?->name }}</td>
         <td><?= $article->enabled ?></td>
         <td>
             <a href="{{ route('backend.article.edit', $article->id) }}" class="btn btn-success btn-sm">Update</a>
