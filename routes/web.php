@@ -6,10 +6,9 @@ use App\Http\Controllers\Backend\LoginController;
 use App\Http\Controllers\Backend\CategoryController;
 use App\Http\Controllers\Backend\ArticleController;
 use App\Http\Controllers\Backend\AdminController;
+use App\Http\Controllers\HomeController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [HomeController::class, 'index'])->name('home.index');
 
 Route::get('/about', function () {
     return view('about');
@@ -18,6 +17,35 @@ Route::get('/about', function () {
 Route::get('/contact', function () {
     return view('contact');
 });
+
+Route::get('/articles', function () {
+    $articles = [
+        [
+            'id' => 1,
+            'title' => 'Economy'
+        ],
+        [
+            'id' => 2,
+            'title' => 'Technical'
+        ]
+    ];
+    return view('frontend/articles', ['articles' => $articles]);
+});
+
+Route::get('/articles/{id}', function ($id) {
+    $articles = [
+        [
+            'id' => 1,
+            'title' => 'Economy'
+        ],
+        [
+            'id' => 2,
+            'title' => 'Technical'
+        ]
+    ];
+    $article = \Illuminate\Support\Arr::first($articles, fn ($article) => $article['id'] == $id);
+    return view('frontend/article', ['article' => $article]);
+})->name('article');
 
 Route::prefix('/backend')->group(function() {
     Route::middleware('auth:admin')->group(function () {
