@@ -24,6 +24,8 @@ return new class extends Migration
             $table->string('name');
             $table->string('url')->unique();
             $table->boolean('enabled')->default(1);
+            $table->boolean('hot_first')->default(0);
+            $table->boolean('hot_second')->default(0);
             //$table->foreignId('user_id')->constrained();
             $table->foreignId('category_id')->constrained('cms_categories');
             $table->text('content')->nullable();

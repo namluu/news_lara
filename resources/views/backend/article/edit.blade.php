@@ -35,7 +35,7 @@
         </div>
     </div>
     <div class="mb-3">
-        <textarea name="content" cols="100" rows="10" class="form-control"></textarea>
+        <textarea name="content" cols="100" rows="15" class="form-control">{{ $article->content }}</textarea>
     </div>
     <div class="mb-3">
         <button type="submit" class="btn btn-primary">Submit</button>

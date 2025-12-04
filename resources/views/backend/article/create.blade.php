@@ -24,17 +24,40 @@
         </select>
     </div>
     <div class="mb-3">
+        <label for="enabled" class="form-label">Enable: </label>
         <div class="form-check">
             <input type="radio" name="enabled" id="yes" value="1" checked class="form-check-input">
-            <label class="form-check-label" for="yes">Enable</label>
+            <label class="form-check-label" for="yes">Yes</label>
         </div>
         <div class="form-check">
             <input type="radio" name="enabled" id="no" value="0" class="form-check-input">
-            <label class="form-check-label" for="no">Disable</label>
+            <label class="form-check-label" for="no">No</label>
         </div>
     </div>
     <div class="mb-3">
-        <textarea name="content" class="form-control"></textarea>
+        <label for="hot_first" class="form-label">Hot First: </label>
+        <div class="form-check">
+            <input type="radio" name="hot_first" id="yes" value="1"  class="form-check-input">
+            <label class="form-check-label" for="yes">Yes</label>
+        </div>
+        <div class="form-check">
+            <input type="radio" name="hot_first" id="no" value="0" checked class="form-check-input">
+            <label class="form-check-label" for="no">No</label>
+        </div>
+    </div>
+    <div class="mb-3">
+        <label for="hot_second" class="form-label">Hot Second: </label>
+        <div class="form-check">
+            <input type="radio" name="hot_second" id="yes" value="1"  class="form-check-input">
+            <label class="form-check-label" for="yes">Yes</label>
+        </div>
+        <div class="form-check">
+            <input type="radio" name="hot_second" id="no" value="0" checked class="form-check-input">
+            <label class="form-check-label" for="no">No</label>
+        </div>
+    </div>
+    <div class="mb-3">
+        <textarea name="content" class="form-control" rows="15"></textarea>
     </div>
     <div class="mb-3">
         <button type="submit" class="btn btn-primary">Submit</button>

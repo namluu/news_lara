@@ -14,7 +14,9 @@ class Article extends Model
         'enabled',
         'user_id',
         'category_id',
-        'content'
+        'content',
+        'hot_first',
+        'hot_second'
     ];
 
     public function category(): BelongsTo
