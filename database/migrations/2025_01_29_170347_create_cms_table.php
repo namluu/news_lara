@@ -26,9 +26,10 @@ return new class extends Migration
             $table->boolean('enabled')->default(1);
             $table->boolean('hot_first')->default(0);
             $table->boolean('hot_second')->default(0);
-            //$table->foreignId('user_id')->constrained();
+            $table->foreignId('user_id')->constrained('admins');
             $table->foreignId('category_id')->constrained('cms_categories');
             $table->text('content')->nullable();
+            $table->string('image_url')->nullable();
             $table->timestamps();
         });
     }

@@ -11,7 +11,7 @@
         <header class="border-bottom lh-1 py-3">
             <div class="row flex-nowrap justify-content-between align-items-center">
                 <div class="col-4 pt-1">
-                    <a class="blog-header-logo text-body-emphasis text-decoration-none" href="{{ route('home.index') }}">Large</a>
+                    <a class="blog-header-logo text-body-emphasis text-decoration-none" href="{{ route('home.index') }}">Logo</a>
                 </div>
                 <div class="col-4 text-center"> </div>
                 <div class="col-4 d-flex justify-content-end align-items-center">

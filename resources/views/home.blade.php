@@ -4,40 +4,40 @@
 
 @section('content')
     <div class="mb-4 rounded text-body-emphasis container border-bottom pb-4">
+        @if ($firstHotArticle)
         <div class="row">
             <div class="col-sm p-0">
-                <img src="{{ asset('img/download1-1764734738-8776-1764735510.png') }}" alt="">
+                <a href="{{ $firstHotArticle->url }}"><img src="{{ asset('img/'. $firstHotArticle->image_url) }}" alt=""></a>
             </div>
             <div class="col-sm ms-4">
-                <h1 class=""><a href="#" class="text-decoration-none link-body-emphasis">Thông điệp cứng rắn của ông Putin trong xung đột Ukraine</a></h1>
-                <p class="lead my-3">Tổng thống Putin gần đây thường xuyên truyền đi những thông điệp cứng rắn, dường như nhằm củng cố vị thế để tạo đòn bẩy trên bàn đàm phán về Ukraine.</p>
-                <small class="text-body-secondary">January 15, 2024</small>
+                <h1 class="">
+                    <a href="{{ $firstHotArticle->url }}" class="text-decoration-none link-body-emphasis">
+                        {{ $firstHotArticle->name }}
+                    </a>
+                </h1>
+                <p class="lead my-3">{{ Str::words($firstHotArticle->content, 40, '...') }}</p>
+                <small class="text-body-secondary">{{ $firstHotArticle->created_at->diffForHumans() }}</small>
             </div>
         </div>
+        @endif
     </div>
     <div class="row mb-4 border-bottom">
+        @foreach($secondHotArticles as $article)
         <div class="col-md-6">
             <div class="row g-0 overflow-hidden flex-md-row mb-4 position-relative">
                 <div class="col-auto d-none d-lg-block">
-                    <img src="{{ asset('img/download1-1764734738-8776-1764735511.png') }}" alt="" width="200">
+                    <a href="{{ $article->url }}"><img src="{{ asset('img/'.$article->image_url) }}" alt="" width="200"></a>
                 </div>
                 <div class="col ms-4 d-flex flex-column position-static">
-                    <strong class="d-inline-block mb-2 text-primary-emphasis"><a href="#" class="text-decoration-none link-body-emphasis">Dấu hiệu tuổi tác bắt đầu đè nặng lên ông Trump.</a></strong>
-                    <p class="card-text mb-auto">Thượng nghị sĩ Rand Paul cáo buộc ông Hegseth hoặc nói dối về vụ tập kích kép vào "xuồng ma túy" ngoài khơi Venezuela, hoặc không biết cấp dưới đang làm gì.</p>
+                    <strong class="d-inline-block mb-2 text-primary-emphasis">
+                        <a href="{{ $article->url }}" class="text-decoration-none link-body-emphasis">{{ $article->name }}</a>
+                    </strong>
+                    <p class="card-text mb-auto">{{ Str::words($article->content, 40, '...') }}</p>
+                    <small class="text-body-secondary">{{ $article->created_at->diffForHumans() }}</small>
                 </div>
             </div>
         </div>
-        <div class="col-md-6">
-            <div class="row g-0 overflow-hidden flex-md-row mb-4 position-relative">
-                <div class="col-auto d-none d-lg-block">
-                    <img src="{{ asset('img/download1-1764734738-8776-1764735512.png') }}" alt="" width="200">
-                </div>
-                <div class="col ms-4 d-flex flex-column position-static">
-                    <strong class="d-inline-block mb-2 text-primary-emphasis"><a href="#" class="text-decoration-none link-body-emphasis">Nam Phi 'tạm ngừng tham gia' G20 giữa căng thẳng với Mỹ</a></strong>
-                    <p class="card-text mb-auto">Nam Phi cho biết nước này sẽ "tạm ngừng tham gia" các hoạt động thuộc khuôn khổ G20 trong thời gian Mỹ đảm nhận vai trò nước chủ tịch.</p>
-                </div>
-            </div>
-        </div>
+        @endforeach
     </div>
     <div class="row g-5">
         <div class="col-md-7">
